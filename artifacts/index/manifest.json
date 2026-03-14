@@ -1,0 +1,11 @@
+{
+  "model_name": "sentence-transformers/all-MiniLM-L6-v2",
+  "embedding_dim": 384,
+  "documents_count": 31,
+  "chunks_count": 1325,
+  "kb_dir": "knowledge_base",
+  "chunk_size": 1200,
+  "chunk_overlap": 200,
+  "build_time_seconds": 55.96,
+  "vector_db": "FAISS"
+}
